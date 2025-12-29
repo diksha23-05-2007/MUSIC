@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Modern Music Player</title>
+</head>
+
+<body style="
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    font-family:Arial;
+">
+
+    <div style="
+        width:320px;
+        background:rgba(255,255,255,0.15);
+        padding:20px;
+        border-radius:20px;
+        text-align:center;
+        color:white;
+        box-shadow:0 10px 25px rgba(0,0,0,0.4);
+        backdrop-filter:blur(8px);
+    ">
+
+        <h2 style="margin:10px 0;">Music Player</h2>
+        <p style="font-size:14px; opacity:0.8;">Now Playing</p>
+
+        <!-- Online Image -->
+        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d"
+             style="
+                width:180px;
+                height:180px;
+                border-radius:15px;
+                margin:15px 0;
+                object-fit:cover;
+                box-shadow:0 6px 15px rgba(0,0,0,0.5);
+             ">
+
+        <h3 style="margin:5px;">Dream Song</h3>
+        <p style="font-size:13px; opacity:0.8;">Unknown Artist</p>
+
+        <input type="range" style="width:100%; margin:15px 0;">
+
+        <div>
+            <button style="
+                padding:10px 14px;
+                margin:6px;
+                border:none;
+                border-radius:50%;
+                background:#00c6ff;
+                color:white;
+                font-size:16px;
+            ">⏮</button>
+
+            <button style="
+                padding:14px 20px;
+                margin:6px;
+                border:none;
+                border-radius:50%;
+                background:#f72585;
+                color:white;
+                font-size:18px;
+            ">▶</button>
+
+            <button style="
+                padding:10px 14px;
+                margin:6px;
+                border:none;
+                border-radius:50%;
+                background:#00c6ff;
+                color:white;
+                font-size:16px;
+            ">⏭</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
